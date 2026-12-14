@@ -1,0 +1,8 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 31,
+  "entry": "client/dist/index.html",
+  "name": "自媒体创造中心",
+  "slug": "zi-mei-ti-chuang-zao-zhong-xin",
+  "managedCronJobs": []
+}
